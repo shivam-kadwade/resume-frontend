@@ -1,0 +1,180 @@
+/* ===============================
+   Global Reset & Base Styles
+   =============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #111;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   Layout Helpers
+   =============================== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+}
+
+.section h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.section p, 
+.section li {
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+/* ===============================
+   Resume Sections
+   =============================== */
+.resume-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.resume-header h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.resume-header h2 {
+  font-size: 1.5rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.skills, .experience, .projects, .education, .preferences {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.skills ul, .experience ul, .projects ul {
+  list-style: disc inside;
+}
+
+.skills ul li {
+  display: inline-block;
+  margin-right: 1rem;
+  background-color: #eef3fb;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   Chatbot Styles
+   =============================== */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 2rem auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 1rem;
+  height: 400px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  max-width: 80%;
+}
+
+.chat-message.user {
+  background-color: #1a73e8;
+  color: #fff;
+  align-self: flex-end;
+}
+
+.chat-message.bot {
+  background-color: #f1f3f4;
+  color: #111;
+  align-self: flex-start;
+}
+
+.chat-input-container {
+  display: flex;
+  border-top: 1px solid #e0e0e0;
+}
+
+.chat-input-container input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.chat-input-container button {
+  padding: 0 1rem;
+  background-color: #1a73e8;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.chat-input-container button:hover {
+  background-color: #1669c1;
+}
+
+/* ===============================
+   Responsive
+   =============================== */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .skills ul li {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .chat-container {
+    max-width: 100%;
+  }
+}
